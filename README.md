@@ -1,0 +1,3 @@
+# miracleflake
+
+A Nix project.
